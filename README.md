@@ -4,7 +4,27 @@ A list of my publications and work I have advised.
 ## 2026
 - *Inteligência artificial generativa de imagens no ensino de arquitetura: impactos na criatividade e no processo de projeto*. **Gabriel Mustafa Ourique**. Universidade Federal de Santa Maria, Centro de Ciências Sociais e Humanas, Programa de Pós-Graduação em Arquitetura, Urbanismo e Paisagismo, RS, 2026. [Dissertação](https://repositorio.ufsm.br/handle/1/38530)
 
+- *Método da Avaliação por Legendas - MAL*. Olavo Avalone Neto. **PIXO - Revista de Arquitetura, Cidade e Contemporaneidade**. [Paper]().  
 - *Avaliação do potencial geoturístico do geoparque da Quarta Colônia (RS): uma abordagem para o desenvolvimento sustentável*. Martiele Wilhelm, Raquel Weiss, Olavo Avalone Neto, Luis Guilherme Aita Pippi. **DRd - Desenvolvimento Regional em debate**. [Paper](https://doi.org/10.24302/drd.v16.5777)
+
+- *GUARÁ: Hospital Veterinário da Fauna Silvestre no Cerrado*. **Mariana Braga Jorqueira**. Universidade Federal de Santa Maria - Campus Cachoeira do Sul, Curso de Arquitetura e Urbanismo, RS, 2026. [Trabalho de Conclusão de Curso.]()
+
+
+- *INTELIGÊNCIA ARTIFICIAL APLICADA À ANÁLISE CROMÁTICA DA PAISAGEM URBANA: potencialidades e desafios*. **Caroliina Hoffmeister Beltrame** 41ª Jornada Acadêmica Integrada - JAI, 17º Salão da Pós-gradudação. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Análise Semiótica para Avaliação de Produções Projetuais mediadas por GENAI*. **Gabriel Mustafa Ourique** 41ª Jornada Acadêmica Integrada - JAI, 17º Salão da Pós-gradudação. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- Student Housing Design, Management and User Satisfaction in the Federal University of Santa Maria - UFSM*. **Peace Oluwatomisin Sonibare**. 41ª Jornada Acadêmica Integrada - JAI, 17º Salão da Pós-gradudação. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *SPIRIT PARK: a simbologia da liberdade traduzida no desenho da paisagem*. **Fábia Mendes Barreto dos Santos**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Centro Cultural Integração*. **Greisi Fatma Gottlieb Stelter**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *PARQUE VILA NOVA: a paisagem como expressão da memória e da identidade de Cachoeira do Sul*. **Isadora Dias Bido**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Praçça Piá*. **Joana Siqueira Chaves** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)         
+- *Parque Vita: desenvolvimento projetual de um parque urbano*. **Nadine Doebber de Arrial** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Parque Elysium: a mitologiga grega como experiência paisagística*. **Thays Trisch**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Entrelaços: espaço sociocultural de integração comunitária*. **Vanessa da Silva Dorneles** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *ENTRE O ESPAÇO E A EXPERIÊNCIA: aplicação do método de avaliação por legendas no Parque Witeck*. **Brenda de Oliveira Dutra** 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Diagnóstico da Arborização Urbana de Cachoeira do Sul*. **Lais Barbosa Paiva** 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *A Prática do Aikidod comom Ferramenta de Bem-estar e Integração na UFSM: um relato de experiência*. **Vitória Gonçalves da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+ 
+
 ## 2025
 - *Eficácia das ferramentas de realidade virtual na avaliação de espaços interiores residenciais*. **Maurício Martini**. Universidade Federal de Santa Maria, Centro de Ciências Sociais e Humanas, Programa de Pós-Graduação em Arquitetura, Urbanismo e Paisagismo, RS, 2025. [Dissertação](https://repositorio.ufsm.br/handle/1/37390)
 
@@ -14,7 +34,7 @@ A list of my publications and work I have advised.
 - *Método da Avaliação por Legendas - MAL*. Olavo Avalone Neto. **12 Projetar - Reexistir no Mundo Contemporâneo**. [Conference Paper](http://dx.doi.org/10.29327/9786527219705.1330654).
 - *Panorama Regional sobre o Uso de Ferramentas Digitais em Escritórios de Arquitetura*. Maurício Martini, João Gabriel Minussi, Olavo Avalone Neto. **12 Projetar - Reexistir no Mundo Contemporâneo**. [Conference Paper](http://dx.doi.org/10.29327/9786527219705.1138517).
 
-- *CURA: Centro Integrado de Saúde: proposta arquitetônica humanizada para Caçapava do Sul - RS*. **Bianca da Cunha Garcez**. Universidade Federal de Santa Maria - Campus Cachoeira do Sul, Curso de Arquitetura e Urbanismo, RS, 2025. [Trabalho de Conclusão de Curso.]()
+- *CURA: Centro Integrado de Saúde: proposta arquitetônica humanizada para Caçapava do Sul - RS*. **Bianca da Cunha Garcez**. Universidade Federal de Santa Maria - Campus Cachoeira do Sul, Curso de Arquitetura e Urbanismo, RS, 2025. [Trabalho de Conclusão de Curso.](https://repositorio.ufsm.br/handle/1/39850)
 
 - *A Experiência da Criação da Caça ao Tesouro Histórico de Cachoeira do Sul*. 40ª Jornada Acadêmica Integrada - JAI. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *Canto do Encanto: do croqui à maquete na exploração da composição espacial paisagística*. 40ª Jornada Acadêmica Integrada - JAI. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
