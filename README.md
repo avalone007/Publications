@@ -4,7 +4,7 @@ A list of my publications and work I have advised.
 ## 2026
 - *Inteligência artificial generativa de imagens no ensino de arquitetura: impactos na criatividade e no processo de projeto*. **Gabriel Mustafa Ourique**. Universidade Federal de Santa Maria, Centro de Ciências Sociais e Humanas, Programa de Pós-Graduação em Arquitetura, Urbanismo e Paisagismo, RS, 2026. [Dissertação](https://repositorio.ufsm.br/handle/1/38530)
 
-- *Método da Avaliação por Legendas - MAL*. Olavo Avalone Neto. **PIXO - Revista de Arquitetura, Cidade e Contemporaneidade**. [Paper]().  
+- *Método da Avaliação por Legendas - MAL*. Olavo Avalone Neto. **PIXO - Revista de Arquitetura, Cidade e Contemporaneidade**. [Paper](https://doi.org/10.15210/pixo.v10i39.32735).  
 - *Avaliação do potencial geoturístico do geoparque da Quarta Colônia (RS): uma abordagem para o desenvolvimento sustentável*. Martiele Wilhelm, Raquel Weiss, Olavo Avalone Neto, Luis Guilherme Aita Pippi. **DRd - Desenvolvimento Regional em debate**. [Paper](https://doi.org/10.24302/drd.v16.5777)
 
 - *GUARÁ: Hospital Veterinário da Fauna Silvestre no Cerrado*. **Mariana Braga Jorqueira**. Universidade Federal de Santa Maria - Campus Cachoeira do Sul, Curso de Arquitetura e Urbanismo, RS, 2026. [Trabalho de Conclusão de Curso.]()
