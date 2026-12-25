@@ -23,6 +23,8 @@ A list of my publications and work I have advised.
 - *ENTRE O ESPAÇO E A EXPERIÊNCIA: aplicação do método de avaliação por legendas no Parque Witeck*. **Brenda de Oliveira Dutra**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *Diagnóstico da Arborização Urbana de Cachoeira do Sul*. **Lais Barbosa Paiva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *Diretrizes para a Arborização Urbana de Cachoeira do Sul: parâmetros para a definição de locais e espécies*. **Carol Oliveira da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Levantamento e Sistematização de Dados para o Plano de Arborização Urbana de Cachoeira do Sul (RS)*. **Denize Calheiro**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+
 - *A Prática do Aikido como Ferramenta de Bem-estar e Integração na UFSM: um relato de experiência*. **Vitória Gonçalves da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
  
 
