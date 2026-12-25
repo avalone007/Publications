@@ -16,13 +16,14 @@ A list of my publications and work I have advised.
 - *SPIRIT PARK: a simbologia da liberdade traduzida no desenho da paisagem*. **Fábia Mendes Barreto dos Santos**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *Centro Cultural Integração*. **Greisi Fatma Gottlieb Stelter**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *PARQUE VILA NOVA: a paisagem como expressão da memória e da identidade de Cachoeira do Sul*. **Isadora Dias Bido**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
-- *Praçça Piá*. **Joana Siqueira Chaves** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)         
-- *Parque Vita: desenvolvimento projetual de um parque urbano*. **Nadine Doebber de Arrial** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Praçça Piá*. **Joana Siqueira Chaves**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)         
+- *Parque Vita: desenvolvimento projetual de um parque urbano*. **Nadine Doebber de Arrial**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
 - *Parque Elysium: a mitologiga grega como experiência paisagística*. **Thays Trisch**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
-- *Entrelaços: espaço sociocultural de integração comunitária*. **Vanessa da Silva Dorneles** 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
-- *ENTRE O ESPAÇO E A EXPERIÊNCIA: aplicação do método de avaliação por legendas no Parque Witeck*. **Brenda de Oliveira Dutra** 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
-- *Diagnóstico da Arborização Urbana de Cachoeira do Sul*. **Lais Barbosa Paiva** 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
-- *A Prática do Aikidod comom Ferramenta de Bem-estar e Integração na UFSM: um relato de experiência*. **Vitória Gonçalves da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Entrelaços: espaço sociocultural de integração comunitária*. **Vanessa da Silva Dorneles**. 41ª Jornada Acadêmica Integrada - JAI, 18º Salão de Ensino. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *ENTRE O ESPAÇO E A EXPERIÊNCIA: aplicação do método de avaliação por legendas no Parque Witeck*. **Brenda de Oliveira Dutra**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Diagnóstico da Arborização Urbana de Cachoeira do Sul*. **Lais Barbosa Paiva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *Diretrizes para a Arborização Urbana de Cachoeira do Sul: parâmetros para a definição de locais e espécies*. **Carol Oliveira da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
+- *A Prática do Aikido como Ferramenta de Bem-estar e Integração na UFSM: um relato de experiência*. **Vitória Gonçalves da Silva**. 41ª Jornada Acadêmica Integrada - JAI, 21º Salão de Extensão. [Resumo](https://portal.ufsm.br/jai/trabalho/anais.html)
  
 
 ## 2025
